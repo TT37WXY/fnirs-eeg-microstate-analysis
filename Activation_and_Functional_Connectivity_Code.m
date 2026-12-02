@@ -3,6 +3,9 @@
 % Select the data root containing T1, T2 and T3 if it is not beside this file.
 
 samplingRate = 3.90625;
+% The stored signals span -5 to 15 s relative to block onset, so this window is
+% on the stored time axis: [5 15] s here corresponds to 0-10 s post-stimulus,
+% which is the averaging window reported in the Methods.
 timeWindow = [5 15];
 dataRoot = fileparts(mfilename('fullpath'));
 

@@ -70,7 +70,8 @@ Each `data.mat` must contain a struct variable `NIRS` with two fields:
 Each field is a **cell array with one cell per participant**, in the original acquisition order.
 Each cell holds an array of size `time × channel × trial` (a `time × 1 × channel × trial` array is
 also accepted and is reshaped automatically). Values are HbO concentration changes in source units
-after spline motion correction and band-pass filtering.
+after spline motion correction and band-pass filtering. Each trial spans **−5 s to +15 s**
+relative to block onset; the 5 s preceding onset serve as the pre-stimulus baseline.
 
 The data root defaults to the folder containing the script. If the expected file is not found,
 a folder-selection dialog opens.
@@ -119,7 +120,7 @@ Results are returned to the workspace as the struct `results`.
 | Parameter | Value | Meaning |
 |---|---|---|
 | `samplingRate` | `3.90625` Hz | Sampling rate of the preprocessed data (reported as 3.91 Hz in the Methods). |
-| `timeWindow` | `[5 15]` s | Post-stimulus averaging window used for activation. Corresponds to samples 20–59 (`round(t × samplingRate)`). |
+| `timeWindow` | `[5 15]` s | Averaging window for activation, expressed on the **stored time axis**, which begins 5 s before block onset. It therefore corresponds to **0–10 s post-stimulus**, the window reported in the Methods (samples 20–59, `round(t × samplingRate)`). |
 
 ### 4.3 Processing
 

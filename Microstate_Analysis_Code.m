@@ -1,8 +1,6 @@
 %   This code is modified based on "MICROSTATELAB: The EEGLAB toolbox for resting-state microstate 
 %   analysis by Thomas Koenig and Delara Aryan",We have reference MICROSTATELAB within the Materials and
-%   Methods section 
-%   %   Based on EEGLAB and MICROSTATELAB: The EEGLAB toolbox for resting-state microstate analysis
-%   Version 1.0
+%   Methods section
 % ---------------------------------
 % 
 
